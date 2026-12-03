@@ -5,3 +5,11 @@ artifacts/
 *.zip
 .venv/
 .ipynb_checkpoints/
+*.pt
+*.npz
+*.log
+device.json
+env.json
+junyi*.json
+**/data/
+**/datasets/
