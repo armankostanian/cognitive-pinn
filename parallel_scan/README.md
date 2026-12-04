@@ -25,7 +25,7 @@ The complete GPU benchmark is intended for a CUDA device:
 
     python bench.py --exp e2,e3_L,e3_K,e4 --device cuda --out results_gpu_local.jsonl
 
-These commands create new output files in the current directory. Junyi learner data are not included. The bibliography and existing README files inspected for this preparation did not contain a direct download URL for Junyi; the data source remains: TODO: укажите источник набора.
+These commands create new output files in the current directory. Junyi learner data are not included. Источник набора данных: Junyi Academy Math Practicing Log (to Jan. 2015), PSLC DataShop, https://pslcdatashop.web.cmu.edu/DatasetInfo?datasetId=1198; описание: Chang H.-S., Hsu H.-J., Chen K.-T. Modeling Exercise Relationships in E-Learning: A Unified Approach. Proceedings of EDM 2015, pp. 532–535. Данные в репозиторий не включены.
 
 ## Versions and provenance
 
