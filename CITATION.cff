@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the work in which the method is described."
+title: "Параллельный алгоритм точного вычисления траекторий и оценивания параметров диссипативных моделей обучения на графических процессорах"
+authors:
+  - family-names: Kostanian
+    given-names: Arman
+  - family-names: Beklaryan
+    given-names: Armen L.
+preferred-citation:
+  type: article
+  title: "Параллельный алгоритм точного вычисления траекторий и оценивания параметров диссипативных моделей обучения на графических процессорах"
+  authors:
+    - family-names: Kostanian
+      given-names: Arman
+    - family-names: Beklaryan
+      given-names: Armen L.

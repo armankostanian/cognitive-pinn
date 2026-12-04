@@ -1,0 +1,6 @@
+# Versions recorded for the lightweight CPU test environment:
+numpy==2.0.2
+torch==2.8.0
+
+# pytest is needed to run tests/test_scan.py; its version was not recorded.
+pytest

@@ -166,3 +166,7 @@ folds shared across models and DeLong significance testing.
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+## Article 3 parallel scan
+
+Code, lightweight tests, and aggregated benchmark results for the parallel prefix algorithms are in [parallel_scan/](parallel_scan/). This directory does not include Junyi learner records.
